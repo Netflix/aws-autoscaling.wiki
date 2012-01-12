@@ -1,1 +1,31 @@
-Welcome to the aws-autoscaling wiki!
+
+h1. How-tos
+
+* "Getting Started Guide":Auto Scaling Getting Started Guide]
+* "Publish Metrics to Cloudwatch":Publishing Metrics to Cloudwatch]
+* "Lessons learned":
+* "Configure Dynamic Auto Scaling Rules":Configuring Triggers and Rules]
+* "Setup Notifications for Scaling Events":Setting Up SNS Notifications]
+* "Increase Your Instance Utility":Increase instance utility with auto scaling]
+* "Edge Cases":
+
+h1. External Resources
+
+|_. Auto Scaling |_. Cloud Watch |
+| "Auto Scaling Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide | "Amazon CloudWatch Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide |
+| "Auto Scaling Developer Guide":http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide | "Amazon CloudWatch Developer Guide":http://docs.amazonwebservices.com/AmazonCloudWatch/latest/DeveloperGuide |
+| "Auto Scaling API Reference":http://docs.amazonwebservices.com/AutoScaling/latest/APIReference | "Amazon CloudWatch API Reference":http://docs.amazonwebservices.com/AmazonCloudWatch/latest/APIReference |
+
+h1. In case of Emergency (Turn it off)
+* Set min, desired and max to be the same for the group
+** They should also be set to a value greater than the capacity you think you need
+* Disable scaling actions
+** Command:
+```
+as-suspend-processes MyAutoScalingGroup
+as-resume-processes MyAutoScalingGroup
+```
+** [AWS Quick Reference|http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/US_SuspendResume.html]
+** [AWS Detailed Doc|http://docs.amazonwebservices.com/AutoScaling/latest/APIReference/API_SuspendProcesses.html]
+
+h1. Background on Auto Scaling
