@@ -1,8 +1,6 @@
-h1. Overview
-
 This documentation describes the steps to configure auto scale notifications.
 
-h1. SNS
+h2. SNS
 
 First, a topic needs to be created to receive the auto scale events.  This needs to be done before the auto scale alarms have been defined.
 
@@ -27,10 +25,10 @@ For example:
 ```
 ./scale-up.sh web 15 "NFLX/Foo" "FallbackThrottler_numCurrentRequests" 14 60 5 1800 *arn:aws:sns:us-east-1:111111111:web-notifications*
 ```
-For more information on setting up auto scale see Configuring: "Triggers and Rules":wiki/Configuring-Dynamic-Auto-Scaling
+For more information on setting up auto scaling see Configuring: "Triggers and Rules":wiki/Configuring-Dynamic-Auto-Scaling
 
 
-h2. Commandline
+h3. Commandline
 
 Amazon documentation "here":http://docs.amazonwebservices.com/sns/latest/cli/sns_create_topic.html  CLI example below,
 
@@ -38,13 +36,13 @@ Amazon documentation "here":http://docs.amazonwebservices.com/sns/latest/cli/sns
 sns-create-topic foo-bar
 ```
 
-h1. Email
+h2. Email
 
 To receive email notifications a subscriber needs to be registered to the topic.
 
-h2. Commandline
+h3. Commandline
 
-Amazon documentation [here|http://docs.amazonwebservices.com/sns/latest/cli/sns_subscribe.html].  CLI example below,
-{code}
+Amazon documentation "here":http://docs.amazonwebservices.com/sns/latest/cli/sns_subscribe.html.  CLI example below:
+```
 sns-subscribe arn:aws:sns:us-east-1:365928882516:Foo --protocol email --endpoint someDl@netflix.com
-{code}
+```
