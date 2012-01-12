@@ -1,13 +1,12 @@
-
 h1. How-tos
 
-* "Getting Started Guide":Auto Scaling Getting Started Guide
-* "Publish Metrics to Cloudwatch":Publishing Metrics to Cloudwatch
-* "Lessons learned":
-* "Configure Dynamic Auto Scaling Rules":Configuring Triggers and Rules
-* "Setup Notifications for Scaling Events":Setting Up SNS Notifications
-* "Increase Your Instance Utility":Increase instance utility with auto scaling
-* "Edge Cases":
+* "Getting Started Guide":Getting-Started-Guide
+* "Publishing Metrics to Cloud Watch":Publishing-Metrics-to-Cloud-Watch
+* "Lessons Learned":Lessons-Learned
+* "Configuring Dynamic Auto Scaling":Configuring-Dynamic-Auto-Scaling
+* "Setting Up Notifications for Events":Setting-Up-Notifications-for-Events
+* "Increase Your Instance Utility":Increase-Your-Instance-Utility
+* "Edge Cases":Edge-Cases
 
 h1. External Resources
 
