@@ -19,20 +19,15 @@ Note, the load average range is between 1 and 3.  Also, the duration of time nea
 
 h2. Application metrics for scaling
 
-To further improve instance utility, consider auto scaling using an application metric.  The previous example used system load average, a measure of CPU queue length.  The problem with a single measurement for scaling is the assumption there is a single limiting resource.  A measurement that takes into consideration multiple limiting resources is probably more accurate.  For example, requests-per-second (RPS), can be used to measure the average number of requests per instance without impacting quality of service (QoS).  The challenge is to find a strong correlation between RPS and QoS.  Below are two graphs showing a strong correlation between RPS and QoS.  The first graph is RPS, per instance, followed by aggregate system queueing, a proxy for QoS.
-
-!images/increaseYourInstanceUtility/rps.png!
+To further improve instance utility, consider auto scaling using an application metric.  The previous example used system load average, a measure of CPU queue length.  The problem with a single measurement for scaling is the assumption there is a single limiting resource.  A measurement that takes into consideration multiple limiting resources is probably more accurate.  For example, requests-per-second (RPS), can be used to measure the average number of requests per instance without impacting quality of service (QoS).  The challenge is to find a strong correlation between RPS and QoS.  Below are two graphs showing a strong correlation between RPS and QoS.  The first graph is RPS, per instance, followed by aggregate system queuing, a proxy for QoS.
 
 !images/increaseYourInstanceUtility/queueSize.png!
 
-
-We can use this information to configure a much more specific scaling policy.  From the graphs, queuing increases when the application exceeds 25 RPS.  To avoid queuing, and improve the QoS, we define an auto scaling policy as follows.  If RPS exceeds 20, scale by 10%.  If RPS falls below 10 scale down by 10%.  Below are the graphs: total RPS, RPS per instance, total queueing, with dynamic auto scaling.
+We can use this information to configure a much more specific scaling policy.  From the graphs, queuing increases when the application exceeds 25 RPS.  To avoid queuing, and improve the QoS, we define an auto scaling policy as follows.  If RPS exceeds 20, scale by 10%.  If RPS falls below 10 scale down by 10%.  Below are the graphs: total RPS, RPS per instance, total queuing, with dynamic auto scaling.
 
 !images/increaseYourInstanceUtility/completedTasks.png!
 
-!images/increaseYourInstanceUtility/completedTasksPerInstance.png!
-
 !images/increaseYourInstanceUtility/queueingAS.png!
 
-Queueing still occurs, but is mitigated by the auto scaling policy.  Note, in the morning, queueing occurs more frequently as the farm scales up to meet initial demand.
+Queuing still occurs, but is mitigated by the auto scaling policy.  Note, in the morning, queuing occurs more frequently as the farm scales up to meet initial demand.
 
