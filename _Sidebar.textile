@@ -1,4 +1,4 @@
-h2. How-tos
+h3. How-tos
 
 * "Getting Started Guide":wiki/Getting-Started-Guide
 * "Publishing Metrics to Cloud Watch":wiki/Publishing-Metrics-to-Cloud-Watch
@@ -7,3 +7,11 @@ h2. How-tos
 * "Setting Up Notifications for Events":wiki/Setting-Up-Notifications-for-Events
 * "Increase Your Instance Utility":wiki/Increase-Your-Instance-Utility
 * "Edge Cases":wiki/Edge-Cases
+
+h3. External Resources
+* "Auto Scaling Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide
+* "Auto Scaling Developer Guide":http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide
+* "Auto Scaling API Reference":http://docs.amazonwebservices.com/AutoScaling/latest/APIReference
+* "Amazon CloudWatch Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide
+* "Amazon CloudWatch Developer Guide":http://docs.amazonwebservices.com/AmazonCloudWatch/latest/DeveloperGuide
+* "Amazon CloudWatch API Reference":http://docs.amazonwebservices.com/AmazonCloudWatch/latest/APIReference |
