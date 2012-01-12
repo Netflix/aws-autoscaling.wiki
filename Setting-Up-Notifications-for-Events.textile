@@ -25,7 +25,7 @@ Now when you create your scaling policy you need to add the topic as the final p
 
 For example:
 ```
-./scale-up.sh merchweb-live-v004 15 "NFLX/Foo" "FallbackThrottler_numCurrentRequests" 14 60 5 1800 *arn:aws:sns:us-east-1:111111111:web-notifications*
+./scale-up.sh web 15 "NFLX/Foo" "FallbackThrottler_numCurrentRequests" 14 60 5 1800 *arn:aws:sns:us-east-1:111111111:web-notifications*
 ```
 For more information on setting up auto scale see Configuring: "Triggers and Rules":wiki/Configuring-Dynamic-Auto-Scaling
 
