@@ -1,6 +1,7 @@
 h1. Home
 
 h2. Background on Auto Scaling
+For a more thorough description, please see the "Amazon Documentation":http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/WhatIsAutoScaling.html.
 
 h2. In case of Emergency (Turn it off)
 * Set min, desired and max to be the same for the group
