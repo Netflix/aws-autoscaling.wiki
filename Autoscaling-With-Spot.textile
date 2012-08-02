@@ -1,0 +1,6 @@
+
+
+h2. Reference
+"Amazon Spot Autoscaling Guide":http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/US-SpotInstances.html
+"Launch Configuration API":http://docs.amazonwebservices.com/AutoScaling/latest/APIReference/API_CreateLaunchConfiguration.html
+"Details about Spot":http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/using-spot-instances.html

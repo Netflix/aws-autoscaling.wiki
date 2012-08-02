@@ -1,1 +1,18 @@
-place holder
+Below is a brief guide to how you might leverage auto scaling to make optimal use of your reserved instances across
+different workloads.
+
+h2. Calculating free reservations
+
+h3. Free Reservations Visualized
+
+!images/freeReservations/freeReservations.png!
+
+h2. Setting up auto scaling
+
+h3. Simple case
+
+h3. Advanced case
+
+h3. Unfortunate complexity
+
+h2. Conclusion
