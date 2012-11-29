@@ -1,12 +1,9 @@
 h3. How-tos
 
-* "Getting Started Guide":wiki/Getting-Started-Guide
 * "Publishing Metrics to Cloud Watch":wiki/Publishing-Metrics-to-Cloud-Watch
 * "Lessons Learned":wiki/Lessons-Learned
-* "Configuring Dynamic Auto Scaling":wiki/Configuring-Dynamic-Auto-Scaling
 * "Setting Up Notifications for Events":wiki/Setting-Up-Notifications-for-Events
 * "Increase Your Instance Utility":wiki/Increase-Your-Instance-Utility
-* "Edge Cases":wiki/Edge-Cases
 
 h3. External Resources
 * "Auto Scaling Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide
