@@ -1,6 +1,6 @@
 h3. How-tos
 
-* "Auto Scaling Into":https://github.com/Netflix/asgard/wiki/Auto-Scaling-Intro
+* "Auto Scaling":https://github.com/Netflix/asgard/wiki/Auto-Scaling
 * "Lessons Learned":https://github.com/Netflix/asgard/wiki/Auto-Scaling-Lessons-Learned
 * "Setting Up Notifications for Events":/Netflix/aws-autoscaling/wiki/Setting-Up-Notifications-for-Events
 * "Increase Instance Utility":https://github.com/Netflix/asgard/wiki/Increase-Instance-Utility
