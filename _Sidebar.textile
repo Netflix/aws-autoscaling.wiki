@@ -1,9 +1,9 @@
 h3. How-tos
 
-* "Publishing Metrics to Cloud Watch":wiki/Publishing-Metrics-to-Cloud-Watch
-* "Lessons Learned":wiki/Lessons-Learned
-* "Setting Up Notifications for Events":wiki/Setting-Up-Notifications-for-Events
-* "Increase Your Instance Utility":wiki/Increase-Your-Instance-Utility
+* "Publishing Metrics to Cloud Watch":Publishing-Metrics-to-Cloud-Watch
+* "Lessons Learned":Lessons-Learned
+* "Setting Up Notifications for Events":Setting-Up-Notifications-for-Events
+* "Increase Your Instance Utility":Increase-Your-Instance-Utility
 
 h3. External Resources
 * "Auto Scaling Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide
