@@ -1,10 +1,9 @@
 h3. How-tos
 
-* "Home":Home
-* "Publishing Metrics to Cloud Watch":Publishing-Metrics-to-Cloud-Watch
-* "Lessons Learned":Lessons-Learned
-* "Setting Up Notifications for Events":Setting-Up-Notifications-for-Events
-* "Increase Your Instance Utility":Increase-Your-Instance-Utility
+* "Auto Scaling Into":https://github.com/Netflix/asgard/wiki/Auto-Scaling-Intro
+* "Lessons Learned":/Netflix/aws-autoscaling/wikiLessons-Learned
+* "Setting Up Notifications for Events":/Netflix/aws-autoscaling/wikiSetting-Up-Notifications-for-Events
+* "Increase Your Instance Utility":/Netflix/aws-autoscaling/wikiIncrease-Your-Instance-Utility
 
 h3. External Resources
 * "Auto Scaling Getting Started Guide":http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide
