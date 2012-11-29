@@ -1,5 +1,6 @@
 h3. How-tos
 
+* "Home":Home
 * "Publishing Metrics to Cloud Watch":Publishing-Metrics-to-Cloud-Watch
 * "Lessons Learned":Lessons-Learned
 * "Setting Up Notifications for Events":Setting-Up-Notifications-for-Events
